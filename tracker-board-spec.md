@@ -10,7 +10,7 @@ A space (web artifact) with its own database. Simple, small, clickable design. N
 
 ## Role record fields
 
-Company, title, URL, location, pay, company type (big tech / frontier AI / large public / mid-size / startup / hardware / pharma-bio / university / consulting), channel (LinkedIn Easy Apply / LinkedIn other / direct), status (opportunity / packet_ready / lead / applied / interviewing / closed), email status (submitted / viewed / recruiter_screen / interview / offer / rejected / no_response), appliedAt, trackedAt (add date), firstResponseAt, stageAt, interviewAt, interview stage, blocker, next step, notes, referral contacts (top-3 with affinity).
+Company, title, URL, location, pay, company type / segment (values generated from the user's discovered taxonomy, current version; template examples are illustrative only), channel (LinkedIn Easy Apply / LinkedIn other / direct), status (opportunity / packet_ready / lead / applied / interviewing / closed), email status (submitted / viewed / recruiter_screen / interview / offer / rejected / no_response), appliedAt, trackedAt (add date), firstResponseAt, stageAt, interviewAt, interview stage, blocker, next step, notes, referral contacts (top-3 with affinity).
 
 ## Summary counts
 

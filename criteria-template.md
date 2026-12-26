@@ -1,26 +1,51 @@
 # Application Criteria Template
 
-Fill every bracket. This file is read at the start of every pipeline run.
+This file is generated during onboarding, not filled in from examples. Muse first imports the user's resume/LinkedIn/portfolio, infers candidate industries, functions, company types, seniority, locations, pay bands, and work modes, then confirms each dimension with multi-select questions (must-have / nice-to-have / exclude, free-text other always available). The confirmed selections become the user's taxonomy; criteria below are generated from that taxonomy. Any example values in brackets are illustrative only and must be replaced or deleted, never adopted by default. If evidence and selection conflict, re-ask and record the user's decision. Never force a user into template categories.
+
+## Taxonomy (discovered, versioned)
+
+- Taxonomy version / date: [v1, YYYY-MM-DD; bump on every preference change]
+- Evidence sources: [first imported resume, LinkedIn, portfolio files, dates]
+- Inferred segments (with evidence and confidence): [segment: evidence, strong/weak/aspirational]
+- Conflicts surfaced and resolutions: [signal vs selection, user decision, date]
+
+## Preference capture
+
+For each dimension, record must-have, nice-to-have, and exclude separately. Leave a dimension open and ask if there is no evidence and no selection; do not prefill from examples.
+
+| Dimension | Must-have | Nice-to-have | Exclude | Source (evidence / user selection) |
+|---|---|---|---|---|
+| Industries / domains | | | | |
+| Functions / role families | | | | |
+| Company size / stage / type | | | | |
+| Seniority / scope | | | | |
+| Location / work mode / relocation | | | | |
+| Compensation (floor, structure, equity) | | | | |
+| Visa / work authorization constraints | | | | |
+| Referral-first companies | | | | |
+| Company application caps | | | | |
+| Channels / boards | | | | |
+| Other constraints (travel, on-call, clearance, licenses) | | | | |
 
 ## Target titles and levels
 
-- Primary titles: [e.g. Senior/Staff Data Scientist, AI Engineer, Applied AI Engineer, Machine Learning Engineer]
-- Big tech / FAANG: [lower level acceptable? e.g. yes, Senior non-Research preferred]
-- Widened titles: Senior/Staff Analytics Engineer and Senior/Staff Data Engineer, Analytics are in scope. [Optional qualifier if you want one: only when the JD is AI/semantic-layer focused. Remove the qualifier to increase the pool.]
-- Excluded role types: [e.g. pure BI/dashboard, people-management-only, research-scientist if not wanted]
+- Primary titles: [generated from user's function/seniority selections; illustrative example only: Senior/Staff Data Scientist]
+- Level flexibility by company type: [for each company type in the user's taxonomy, is a lower/higher level acceptable? generated from selections]
+- Adjacent/widened titles: [adjacent role families the user opted into during discovery, with any qualifiers; widening is a user selection, never a template default]
+- Excluded role types: [from user's exclude selections]
 
 ## Location
 
-- Accept: [e.g. Bay Area onsite/hybrid including SF and every-day onsite, or remote]
+- Accept: [generated from location/work-mode selections]
 - Preferred locations: [list]
-- Relocation: [no / flag exceptions for frontier companies]
+- Relocation: [no / yes / flag exceptions for named companies or segments]
 
 ## Pay
 
-- Base floor: [e.g. around $XXXK]
-- Published range rule: [e.g. range must reach $XXXK]
+- Base floor: [user's floor, currency]
+- Published range rule: [e.g. range must reach the floor]
 - Roles with no published pay: [apply / report only]
-- Special categories with different pay rules: [e.g. universities flag below floor; consulting Manager+ and total comp above $XXXK verified or report only]
+- Segments with different pay rules: [only segments in the user's taxonomy that need one, with their rule; illustrative example only: a segment where below-floor roles are flagged, not applied]
 
 ## Channels
 
@@ -28,14 +53,14 @@ Fill every bracket. This file is read at the start of every pipeline run.
 - Other channels: Indeed, Wellfound, Built In, official company boards [adjust]
 - Minimum pace: [e.g. at least N applications/day on other channels; apply all eligible]
 
-## Categories to scan
+## Categories to scan (generated from taxonomy)
 
-- Big tech, frontier AI, large public, mid-size, startup
-- Hardware/semiconductors via direct company sites
-- Pharma / medicine / hospital / biotech
-- Universities in your area [lecturer/staff; no PhD-required tenure roles unless you qualify]
-- Consulting / VC / PE / law firms [geography and level/comp gates]
-- Named companies to always check: [list, e.g. marketplace/mobility companies in your area]
+List only the user's confirmed target segments. Do not copy example categories from this template or from another user's setup.
+
+- [Segment 1 from taxonomy vX: definition, where to scan (boards/direct sites), level/comp gates]
+- [Segment 2: ...]
+- Named companies to always check: [user's list]
+- Excluded segments: [from exclude selections; never scan]
 
 ## Referral-first companies
 
