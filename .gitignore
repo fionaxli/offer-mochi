@@ -1,0 +1,32 @@
+# Personal job-search data: never commit
+*.pdf
+resumes/
+portfolio-bank*.md
+!portfolio-bank-template.md
+answer-bank*.md
+!answer-bank-template.md
+criteria*.md
+!criteria-template.md
+pipeline-run-*.md
+run-log*.md
+jd-skills-tally.md
+tracker-export*.json
+tracker-export*.csv
+*.csv
+.env
+.env.*
+credentials*
+*secret*
+*.pem
+*.key
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+
+# Archives
+*.zip
