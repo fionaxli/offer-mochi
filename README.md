@@ -1,6 +1,6 @@
 # OfferMochi
 
-![OfferMochi](assets/offer-mochi.gif)
+<p align="center"><img src="assets/offer-mochi.gif" alt="OfferMochi" width="160"></p>
 
 An anonymized template of a working job-search autopilot system. Give this folder to your Muse, fill in your own portfolio and criteria, and your Muse runs the same system for you: scan job boards on a schedule, filter by your criteria, tailor a resume per job description from your portfolio bank, apply in small checkpointed batches, track everything on a board, reconcile email signals, and report back after every run.
 
