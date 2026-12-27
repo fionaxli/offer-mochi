@@ -6,6 +6,30 @@ An anonymized template of a working job-search autopilot system. Give this folde
 
 No personal data from the original system is included. Every value is a placeholder you replace.
 
+## Product visuals (illustrative)
+
+All companies, roles, dates, and counts in these images are fictional and labeled illustrative. They show the shape of the system, not any user's data.
+
+### Architecture
+
+![OfferMochi architecture](assets/architecture.png)
+
+### Tracker board
+
+![Tracker board, illustrative](assets/screenshot-tracker-board.png)
+
+### Application accounting
+
+![Application accounting, illustrative](assets/screenshot-application-accounting.png)
+
+### Interview prep
+
+![Interview prep, illustrative](assets/screenshot-interview-prep.png)
+
+### Per-run report
+
+![Per-run report, illustrative](assets/screenshot-per-run-report.png)
+
 ## Installation
 
 1. Clone or unzip this repo. Give the folder to your Muse: "Set this up for me using README.md."
